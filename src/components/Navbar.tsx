@@ -38,8 +38,8 @@ export default function Navbar() {
             href="#home"
             className="text-xl font-bold text-white hover:text-amber-400 transition-colors flex items-center gap-2"
           >
-            <span className="w-8 h-8 bg-gradient-to-br from-amber-400 to-orange-500 rounded-lg flex items-center justify-center text-black font-bold text-sm">NS</span>
-            <span>Niharika</span>
+            {/* <span className="w-8 h-8 bg-gradient-to-br from-amber-400 to-orange-500 rounded-lg flex items-center justify-center text-black font-bold text-sm">NS</span> */}
+            <span>Niharika Suru</span>
           </Link>
 
           {/* Desktop Navigation */}

@@ -55,81 +55,69 @@ export default function About() {
   return (
     <section id="about" className="py-20 bg-[#0a0a0a] overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+        {/* <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start"> */}
+          <div className="grid grid-cols-1 lg:grid-cols-10 gap-12 items-start">
+
           {/* Left Content */}
-          <div className="space-y-8">
-            <ScrollReveal>
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-amber-500/10 border border-amber-500/20 rounded-full text-sm text-amber-400 mb-4">
-                <span className="w-1.5 h-1.5 bg-amber-400 rounded-full" />
-                About Me
-              </div>
-              <h2 className="text-4xl sm:text-5xl font-bold text-white mb-6">
-                Crafting Digital<br />
-                <span className="text-amber-400">Experiences</span>
-              </h2>
-              <p className="text-gray-300 text-lg leading-relaxed">
-                UI/UX Designer & Front-End Developer with 2.5 years of experience
-                delivering intuitive, responsive, and accessible applications. 
-                Skilled in user research, wireframing, prototyping, and building 
-                scalable web apps.
-              </p>
-            </ScrollReveal>
+          <div className="lg:col-span-7 space-y-8">
 
-            {/* Highlights Row */}
-            <ScrollReveal delay={0.1}>
-              <div className="flex flex-wrap gap-6">
-                {highlights.map((item, index) => (
-                  <div key={index} className="text-center">
-                    <div className="text-2xl sm:text-3xl font-bold text-amber-400 mb-1">
-                      {item.value}
+            <div className="space-y-8">
+              <ScrollReveal>
+                <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-amber-500/10 border border-amber-500/20 rounded-full text-sm text-amber-400 mb-4">
+                  <span className="w-1.5 h-1.5 bg-amber-400 rounded-full" />
+                  About Me
+                </div>
+                <h2 className="text-4xl sm:text-5xl font-bold text-white mb-6">
+                  Crafting Digital<br />
+                  <span className="text-amber-400">Experiences</span>
+                </h2>
+                <p className="text-gray-300 text-lg leading-relaxed">
+                  UI/UX Designer & Front-End Developer with 2.5 years of experience
+                  delivering intuitive, responsive, and accessible applications.
+                  Skilled in user research, wireframing, prototyping, and building
+                  scalable web apps.
+                </p>
+              </ScrollReveal>
+
+              {/* Highlights Row */}
+              <ScrollReveal delay={0.1}>
+                <div className="flex flex-wrap gap-6">
+                  {highlights.map((item, index) => (
+                    <div key={index} className="text-center">
+                      <div className="text-2xl sm:text-3xl font-bold text-amber-400 mb-1">
+                        {item.value}
+                      </div>
+                      <div className="text-gray-400 text-sm">{item.label}</div>
                     </div>
-                    <div className="text-gray-400 text-sm">{item.label}</div>
-                  </div>
-                ))}
-              </div>
-            </ScrollReveal>
+                  ))}
+                </div>
+              </ScrollReveal>
 
-            {/* Skills Cards */}
-            <StaggerContainer className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-              {skills.map((skill, index) => (
-                <StaggerItem key={index}>
-                  <motion.div
-                    className="bg-[#1a1a1a] border border-[#2a2a2a] rounded-xl p-5 hover:border-amber-500/30 transition-colors duration-300 h-full"
-                    whileHover={{ y: -3 }}
-                    transition={{ type: "spring", stiffness: 400, damping: 20 }}
-                  >
-                    <div className="w-10 h-10 bg-amber-500/10 rounded-lg flex items-center justify-center mb-3">
-                      {skill.icon}
-                    </div>
-                    <h3 className="text-white font-semibold mb-2">{skill.title}</h3>
-                    <p className="text-gray-400 text-sm leading-relaxed">{skill.description}</p>
-                  </motion.div>
-                </StaggerItem>
-              ))}
-            </StaggerContainer>
-
-            {/* Tech Stack Badges */}
-            <ScrollReveal delay={0.3}>
-              <p className="text-gray-500 text-sm mb-3">Tech Stack</p>
-              <div className="flex flex-wrap gap-2">
-                {techStack.map((tech, index) => (
-                  <motion.span
-                    key={index}
-                    className="px-3 py-1.5 bg-[#1a1a1a] border border-[#2a2a2a] rounded-lg text-sm text-gray-300 hover:border-amber-500/30 transition-colors"
-                    initial={{ opacity: 0, y: 10 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ delay: index * 0.05 }}
-                  >
-                    {tech}
-                  </motion.span>
+              {/* Skills Cards */}
+              <StaggerContainer className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                {skills.map((skill, index) => (
+                  <StaggerItem key={index}>
+                    <motion.div
+                      className="bg-[#1a1a1a] border border-[#2a2a2a] rounded-xl p-5 hover:border-amber-500/30 transition-colors duration-300 h-full"
+                      whileHover={{ y: -3 }}
+                      transition={{ type: "spring", stiffness: 400, damping: 20 }}
+                    >
+                      <div className="w-10 h-10 bg-amber-500/10 rounded-lg flex items-center justify-center mb-3">
+                        {skill.icon}
+                      </div>
+                      <h3 className="text-white font-semibold mb-2">{skill.title}</h3>
+                      <p className="text-gray-400 text-sm leading-relaxed">{skill.description}</p>
+                    </motion.div>
+                  </StaggerItem>
                 ))}
-              </div>
-            </ScrollReveal>
+              </StaggerContainer>
+            </div>
           </div>
-
           {/* Right Content - Profile Card */}
+            <div className="lg:col-span-3">
           <ScrollReveal direction="right" delay={0.2}>
+          
+
             <div className="flex justify-center lg:justify-end">
               <div className="relative w-full max-w-sm">
                 {/* Main Card */}
@@ -204,7 +192,9 @@ export default function About() {
                 <div className="absolute -z-10 top-4 right-4 w-full h-full bg-amber-500/5 rounded-2xl" />
               </div>
             </div>
+            
           </ScrollReveal>
+          </div>
         </div>
       </div>
     </section>
